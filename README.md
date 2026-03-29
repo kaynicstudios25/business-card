@@ -1,3 +1,6 @@
+
+<img width="100%" alt="business-card" src="https://github.com/user-attachments/assets/2c15cb07-7980-45b6-ae01-9150273ad960" />
+
 # Getting Started
 Install the dependencies and run the project
 ```
@@ -17,3 +20,10 @@ The Fullstack Developer Path aims to teach you everything you need to become a J
 - [Become a Scrimba Pro member](https://scrimba.com/pricing)
 
 Happy Coding!
+
+
+https://github.com/user-attachments/assets/cc7cdccb-d3b7-41db-8f52-3f2527f64891
+
+
+
+
