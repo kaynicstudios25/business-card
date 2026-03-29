@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12&family=Jersey+10&display=swap');
+
+body {
+    margin: 20px;
+    background-image: url(https://images.unsplash.com/photo-1619045119136-349759036541?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dmFwb3J3YXZlfGVufDB8fDB8fHww);
+    background-color: #D904A0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: color-burn;
+}
+
+
+.avatar {
+    width: 200px;
+    border: 4px dashed #D904A0;
+}
+
+.card {
+    width: 500px;
+    margin: 100px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #E7DCF2;
+    color: #8C2771;
+    border: 2px solid #2ABFBF;
+    border-radius: 12px;
+    box-shadow: 10px 10px 20px #8C2771;
+}
+
+/* .border-blue {
+    border: 1px dotted blue;
+} */
+
+h2 {
+   font-family: "Jacquard 12", system-ui;
+    font-weight: 400;
+    font-style: normal; 
+    font-size: 32px;
+    line-height: 12xp;
+}
+
+h2:hover {
+    transform: scale(1.5);
+    transition: 1000ms ease-in-out;
+    cursor: pointer;
+    color: #010326;
+    mix-blend-mode: darken;
+}
+
+h3, p {
+    font-family: "Jersey 10", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3 {
+    font-size: 32px;
+}
+
+p {
+    font-size: 24px;
+}
